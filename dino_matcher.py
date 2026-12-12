@@ -11,7 +11,7 @@ PATCH = 14                   # DINOv2 patch size
 GRID = IMG // PATCH          # 32 x 32 patch grid
 MAP_SIZE = 256               # maps are computed at 256x256, like the thresholds were
 
-DEVICE = "cuda" if torch.cuda.is_available() else "cpu"
+DEVICE = "cuda" if torch.cuda.is_available() else "cpu" 
 
 _transform = T.Compose([
     T.Resize((IMG, IMG)),
