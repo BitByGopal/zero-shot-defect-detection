@@ -38,7 +38,7 @@ def build_bank(model, ref_dir):
     if not files:
         raise FileNotFoundError(f"No reference images found in {ref_dir}")
     feats = [patch_features(model, Image.open(os.path.join(ref_dir, f))) for f in files]
-    return torch.cat(feats, dim=0)                               # (n_images * 1024, 768)
+    return torch.cat(feats, dim=0)                                # (n_images * 1024, 768)
 
 
 @torch.no_grad()
